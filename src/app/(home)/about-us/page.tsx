@@ -39,7 +39,7 @@ const page = () => {
         <h1 className="text-3xl">Teams</h1>
       </div>
 
-      <div className="container mx-auto grid grid-cols-3 gap-8 p-4">
+      <div className="container mx-auto grid md:grid-cols-3 gap-8 p-4">
         <div className="space-y-2 rounded-xl p-8">
           <Image src="/gelileo.jpg" alt="logo" width={500} height={300} />
           <h2 className="line-clamp-5 text-xl font-bold text-orange-400">

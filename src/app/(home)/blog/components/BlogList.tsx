@@ -37,7 +37,7 @@ const BlogList = () => {
   });
 
   return (
-    <div className="container mx-auto grid grid-cols-3 gap-8 p-4">
+    <div className="container mx-auto grid md:grid-cols-3 gap-8 p-4">
       {isPending && (
         <div className="col-span-3 my-16 text-center">
           <p className="text-2xl font-bold">Loading...</p>

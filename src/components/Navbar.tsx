@@ -13,7 +13,7 @@ const Navbar = () => {
       <Link href="/">
         <Image src="/logo.png" alt="logo" width={80} height={200} />
       </Link>
-
+      <div className="hidden md:flex gap-4">
       <Link href="/about-us" className="text-xl">
         About Us
       </Link>
@@ -29,6 +29,8 @@ const Navbar = () => {
       <Link href="/write" className="text-xl">
         Create Blog
       </Link>
+      </div>
+
       {session.status === "unauthenticated" ? (
         <Link href="/login">
           <Button>Sign In</Button>

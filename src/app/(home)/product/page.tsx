@@ -14,7 +14,7 @@ const page = () => {
         solve business problems from end-to-end
       </p>
 
-      <div className="container mx-auto grid grid-cols-3 gap-8 p-4">
+      <div className="container mx-auto grid md:grid-cols-3 gap-8 p-4">
         <div className="space-y-2 rounded-xl p-8">
           <Image src="/produk1.png" alt="logo" width={500} height={300} />
           <p className="w-fit rounded-sm bg-yellow-400 px-4 text-sm text-black">

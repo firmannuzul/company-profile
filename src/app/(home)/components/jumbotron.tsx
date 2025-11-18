@@ -32,7 +32,7 @@ const jumbotron = () => {
         </p>
       </div>
 
-      <div className="flec-col container mt-20 flex items-center justify-center space-y-4 text-center">
+      <div className="container mt-20 items-center justify-center space-y-4 text-center">
         <div>
           <h2 className="text-xl font-semibold">BUSINESS AND SOLUTIONS</h2>
           <h1 className="max-w-3xl text-6xl leading-tight font-bold">
