@@ -32,13 +32,25 @@ const jumbotron = () => {
         </p>
       </div>
 
-      <div className="container mt-20 items-center justify-center space-y-4 text-center">
-        <div>
+      {/* <div className="container mt-20 items-center justify-center space-y-4 text-center">
+        <div className="justify-center text-center">
           <h2 className="text-xl font-semibold">BUSINESS AND SOLUTIONS</h2>
-          <h1 className="max-w-3xl text-6xl leading-tight font-bold">
+          <h1 className="max-w-3xl text-6xl leading-tight font-bold text-center justify-center items-center">
             Together the possibilities are priceless
           </h1>
           <h2 className="mx-auto max-w-2xl text-center text-xl text-gray-600">
+            Innovative solutions for a safer, smarter, digital economy.
+          </h2>
+        </div>
+      </div> */}
+
+      <div className="container mt-20 flex flex-col items-center justify-center space-y-4 text-center">
+        <div>
+          <h2 className="text-xl font-semibold">BUSINESS AND SOLUTIONS</h2>
+          <h1 className="mx-auto max-w-3xl text-6xl leading-tight font-bold">
+            Together the possibilities are priceless
+          </h1>
+          <h2 className="mx-auto max-w-2xl text-xl text-gray-600">
             Innovative solutions for a safer, smarter, digital economy.
           </h2>
         </div>
